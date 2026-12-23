@@ -1,3 +1,27 @@
+# Campus Transit
+
+**An open-source campus shuttle tracking API and mobile client for Nigerian universities.**
+
+Campus Transit is a proposed software project designed to improve campus transportation by helping students access shuttle information and enabling transport administrators to manage campus shuttle services.
+
+## Project Goals
+
+- Help students access shuttle locations, routes, and transport updates.
+- Support better coordination between shuttle drivers and transport administrators.
+- Encourage open-source collaboration and community contributions.
+- Provide a solution that can be adapted to the needs and budgets of Nigerian universities.
+
+## Repository Documentation
+
+- [Contributing Guidelines](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security Policy](SECURITY.md)
+- [Business Model](BUSINESS_MODEL.md)
+- [Bug Report Template](.github/ISSUE_TEMPLATE/bug_report.yml)
+- [Feature Request Template](.github/ISSUE_TEMPLATE/feature_request.yml)
+
+---
+
 # Lab 2: Open-Source Business Models & Community Governance
 
 **Course:** FUTM SWE311 · Open Source Software  
@@ -57,4 +81,4 @@ Objective: Structure a community-ready repository and formulate a sustainable mo
 
 ---
 
-*SWENG LAB · Software Engineering Laboratory*
+_SWENG LAB · Software Engineering Laboratory_

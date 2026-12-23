@@ -21,6 +21,6 @@
       }
     }
   },
-  "remoteUser": "vscode",
+  "remoteUser": "root",
   "postCreateCommand": "npm install 2>/dev/null || true"
 }
